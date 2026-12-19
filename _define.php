@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Typography',
         'Brings smart typographic replacements for your blog entries and comments',
         'Franck Paul and contributors',
-        '11.0.1',
+        '11.1',
         [
-            'date'        => '2026-11-16T14:47:26+0100',
+            'date'        => '2026-12-19T10:48:41+0100',
             'requires'    => [['core', '2.40']],
             'permissions' => 'My',
             'type'        => 'plugin',
