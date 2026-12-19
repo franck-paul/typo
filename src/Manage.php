@@ -11,6 +11,7 @@
  * @copyright Franck Paul contact@open-time.net
  * @copyright GPL-2.0 https://www.gnu.org/licenses/gpl-2.0.html
  */
+
 declare(strict_types=1);
 
 namespace Dotclear\Plugin\typo;
@@ -130,7 +131,7 @@ class Manage
 
         App::backend()->page()->openModule(
             My::name(),
-            My::cssLoad('admin.css')
+            My::cssLoad('admin.css') . App::backend()->page()->jsConfirmClose('typo')
         );
 
         echo App::backend()->page()->breadcrumb(
@@ -217,11 +218,11 @@ class Manage
                     ->items([
                         (new Submit(['saveconfig'], __('Save configuration')))
                             ->accesskey('s'),
-                        ... My::hiddenFields(),
+                        ...My::hiddenFields(),
                     ]),
 
             ])
-        ->render();
+            ->render();
 
         App::backend()->page()->closeModule();
     }
